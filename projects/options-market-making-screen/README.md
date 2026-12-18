@@ -35,7 +35,3 @@ Then open http://127.0.0.1:8050 in a browser. Tested on Python 3.11.
 - European calls and puts only.
 - Quote skew uses the net position in a strike and call or put across all expiries.
 - Market data is random, so prices say nothing about real markets.
-
-## Next
-
-Barrier options, trading the underlying to hedge delta, and a skew based on the book's total vega.
