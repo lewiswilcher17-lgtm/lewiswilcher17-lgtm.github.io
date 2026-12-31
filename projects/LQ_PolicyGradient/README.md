@@ -9,7 +9,7 @@ The system is `x[t+1] = A x[t] + B u[t] + noise` with actions `u[t] = -K[t] x[t]
 | File | What it does |
 |---|---|
 | `KnownParams.ipynb` | Gradient descent using the exact gradient, with `A` and `B` known. Checked against the optimal gains from the Riccati recursion. |
-| `UnknownParams.ipynb` | Gradient descent using a gradient estimated from simulated episode costs only, without using `A` or `B` in the updates. |
+| `UnknownParams_.ipynb` | Gradient descent using a gradient estimated from simulated episode costs only, without using `A` or `B` in the updates. |
 
 ## Method when A and B are unknown
 
